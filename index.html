@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arcadethememer Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0d1117;
+    color:white;
+    line-height:1.6;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+    background:linear-gradient(135deg,#5865F2,#7a2fff);
+}
+
+header h1{
+    font-size:clamp(3rem,8vw,6rem);
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:clamp(1rem,3vw,1.5rem);
+    opacity:.9;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:white;
+    color:#5865F2;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:2rem;
+    color:#7a8cff;
+}
+
+.about{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+    font-size:1.1rem;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    margin-top:40px;
+}
+
+.stat{
+    background:#161b22;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.stat h3{
+    font-size:2rem;
+    color:#5865F2;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#161b22;
+    border-radius:15px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact-box{
+    background:#161b22;
+    max-width:700px;
+    margin:auto;
+    padding:35px;
+    border-radius:15px;
+}
+
+.contact a{
+    color:#7a8cff;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    color:#888;
+    border-top:1px solid #222;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Arcadethememer</h1>
+    <p>Meme GIF Creator • Animator • Content Designer</p>
+    <a href="#about" class="btn">View Portfolio</a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <div class="about">
+        Welcome to my portfolio! I'm Arcadethememer, a creator focused on
+        meme GIFs, reaction GIFs, funny edits, animations, and digital content.
+        I enjoy turning funny ideas into shareable content that stands out online.
+    </div>
+
+    <div class="stats">
+        <div class="stat">
+            <h3>100+</h3>
+            <p>GIFs Created</p>
+        </div>
+
+        <div class="stat">
+            <h3>50+</h3>
+            <p>Meme Projects</p>
+        </div>
+
+        <div class="stat">
+            <h3>24/7</h3>
+            <p>Creativity</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>My Work</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/600x400?text=Meme+GIF+1" alt="">
+            <div class="card-content">
+                <h3>Meme GIFs</h3>
+                <p>Funny animated GIFs made for communities, servers, and social media.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/600x400?text=Reaction+GIF" alt="">
+            <div class="card-content">
+                <h3>Reaction GIFs</h3>
+                <p>Custom reactions with smooth animations and meme energy.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/600x400?text=Custom+Animation" alt="">
+            <div class="card-content">
+                <h3>Custom Animations</h3>
+                <p>Unique animated projects tailored to specific ideas and themes.</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/600x400?text=Video+Edits" alt="">
+            <div class="card-content">
+                <h3>Video Edits</h3>
+                <p>Creative edits, meme clips, and internet-style content.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact">
+    <h2>Contact</h2>
+
+    <div class="contact-box">
+        <p>
+            Interested in my work or want a custom GIF, meme edit, or animation?
+        </p>
+
+        <br>
+
+        <p>
+            Discord: <strong>YourDiscord</strong>
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:your@email.com">
+                your@email.com
+            </a>
+        </p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Arcadethememer. All Rights Reserved.
+</footer>
+
+</body>
+</html>
